@@ -1,5 +1,7 @@
 #All tips for the patient interview</h1>
-##Tips are only displayed when a subject's rating on that item is lower than local or national median.
+
+Tips are only displayed when a subject's rating on that item is lower than local or national median.
+
 Please make suggestions or edits to improve the advice.
 
 ###During today's visit, did this provider explain things in a way that was easy to understand?
