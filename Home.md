@@ -1,4 +1,4 @@
-#All tips for the patient interview</h1>
+#All tips for the healthcare provider based on survey results</h1>
 
 Tips are only displayed when a subject's rating on that item is lower than local or national median.
 
